@@ -1,0 +1,22 @@
+# SQLite
+*.db
+*.sqlite
+*.sqlite3
+
+# PostgreSQL dumps
+
+*.dump
+
+# MySQL dumps
+*.sql.gz
+*.mysql
+
+# MongoDB dumps
+*.bson
+*.json
+
+# General database files
+*.db-journal
+*.data
+*.bak
+*.backup
