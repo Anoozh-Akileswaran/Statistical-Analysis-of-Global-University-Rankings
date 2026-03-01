@@ -1,0 +1,1 @@
+# Statistical-Analysis-of-Global-University-Rankings
